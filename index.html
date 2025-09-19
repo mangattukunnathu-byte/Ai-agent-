@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Mini Gemini - Personal AI Agent</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Mini Gemini</h2>
+        <button id="newChatBtn">+ New Chat</button>
+      </div>
+      <ul id="sessionList" class="session-list"></ul>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="main">
+      <header class="chat-header">
+        <h3>Gemini AI Assistant 🤖</h3>
+      </header>
+
+      <div id="messages" class="messages"></div>
+
+      <!-- Composer with Send Button -->
+      <div class="composer">
+        <textarea id="userInput" placeholder="Type your message... (Enter to send, Shift+Enter for newline)"></textarea>
+        <button id="sendBtn">➤</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
